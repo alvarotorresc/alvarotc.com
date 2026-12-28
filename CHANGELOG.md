@@ -7,6 +7,11 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). E
 ### Cambiado
 
 - Ficha de Cheesy actualizada a su versión 0.4.0.
+- El post de BaseCero avisa de que la app está retirada.
+
+### Eliminado
+
+- Ficha de BaseCero y sus menciones en Sobre mí y Proyectos. Sus direcciones redirigen a la página de proyectos.
 
 ## [1.1.0] - 2026-10-09
 

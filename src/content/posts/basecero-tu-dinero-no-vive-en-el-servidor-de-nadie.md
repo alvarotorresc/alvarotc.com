@@ -7,6 +7,8 @@ draft: false
 tags: ['foss', 'privacy', 'local-first', 'pwa', 'finanzas', 'producto']
 ---
 
+> **Nota (diciembre de 2026):** BaseCero está retirada. Ya no la mantengo y el repositorio ya no está publicado, así que los pasos para instalarla y la dirección del código que aparecen aquí ya no sirven.
+
 Instala una app de finanzas cualquiera y mira lo que te pide antes de dejarte apuntar el primer gasto. Un correo. Una contraseña. Casi siempre, las credenciales de tu banco, para «sincronizar tus movimientos automáticamente». A cambio no pagas nada.
 
 Ese trato tiene una parte que no sale en la pantalla de registro. Alguien está montando, en un servidor que no es tuyo, la lista de dónde compras, cuánto ganas, cuándo cambias de trabajo y qué te preocupa lo suficiente como para apuntarlo. Es probablemente el archivo más íntimo que existe sobre una persona, y cuanto más crece y más manos lo tocan, más gente que no eres tú decide qué se hace con él. La regla es vieja y no falla: si es gratis y necesita tus datos bancarios, la pregunta correcta es qué se está vendiendo.
@@ -56,7 +58,7 @@ Es el mismo trato que con las llaves de casa. A cambio de que no exista ninguna 
 
 ## Cómo se consigue y cómo se instala
 
-No hay tienda ni instalador. BaseCero es una web que tu navegador guarda como aplicación: icono propio, pantalla completa y funcionamiento sin conexión. Abre [basecero.alvarotc.com](https://basecero.alvarotc.com) y, según lo que uses:
+No hay tienda ni instalador. BaseCero es una web que tu navegador guarda como aplicación: icono propio, pantalla completa y funcionamiento sin conexión. Abre basecero.alvarotc.com y, según lo que uses:
 
 - **Android, con Chrome.** Acepta el aviso «Instalar aplicación» si aparece. Si no aparece: menú ⋮ → «Añadir a pantalla de inicio».
 - **iPhone y iPad, solo con Safari.** Botón Compartir → «Añadir a pantalla de inicio». Tiene que ser Safari: iOS no permite instalar aplicaciones web desde Chrome ni Firefox. Es una limitación de Apple, no de BaseCero.
@@ -66,6 +68,6 @@ Tarda diez segundos y no pide nada a cambio: ni correo, ni registro, ni permisos
 
 ## Empieza en cero
 
-El código está en [github.com/alvarotorresc/basecero](https://github.com/alvarotorresc/basecero), con licencia MIT y sin nada escondido. Si llevas tus gastos a mano y quieres seguir siendo dueño de ellos, BaseCero es tuya: pruébala una tarde con el mes que estés cursando y verás enseguida si te encaja.
+El código está en github.com/alvarotorresc/basecero, con licencia MIT y sin nada escondido. Si llevas tus gastos a mano y quieres seguir siendo dueño de ellos, BaseCero es tuya: pruébala una tarde con el mes que estés cursando y verás enseguida si te encaja.
 
 Y si le falta algo, o algo no cuadra, el sitio para decirlo es el repositorio. Ahí lo leo y ahí contesto, en abierto.

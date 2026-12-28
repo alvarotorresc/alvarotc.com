@@ -30,7 +30,12 @@ const cv = [
   { source: '/es/cv/', destination: '/cv/Alvaro_Torres_Carrasco_CV_ES.pdf', permanent: false },
 ];
 
-const expected = [...topics, ...cv];
+const retired = [
+  { source: '/projects/basecero/', destination: '/projects/', permanent: true },
+  { source: '/es/projects/basecero/', destination: '/es/projects/', permanent: true },
+];
+
+const expected = [...topics, ...cv, ...retired];
 
 describe('vercel.json redirects', () => {
   it('permanently redirects every renamed topic page in both languages', () => {
@@ -39,6 +44,10 @@ describe('vercel.json redirects', () => {
 
   it('sends the old CV pages to the PDF of their language', () => {
     expect(vercel.redirects).toEqual(expect.arrayContaining(cv));
+  });
+
+  it('sends the retired BaseCero pages to the projects page of their language', () => {
+    expect(vercel.redirects).toEqual(expect.arrayContaining(retired));
   });
 
   it('normalises /cv to /cv/ before redirecting', () => {

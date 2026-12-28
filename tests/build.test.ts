@@ -26,8 +26,6 @@ const routes = [
   'es/projects/devtools/index.html',
   'projects/cheesy/index.html',
   'es/projects/cheesy/index.html',
-  'projects/basecero/index.html',
-  'es/projects/basecero/index.html',
   'projects/quedamos/index.html',
   'es/projects/huellas/index.html',
   'blog/index.html',
@@ -208,13 +206,6 @@ describe.skipIf(!built)('built project pages', () => {
     });
   });
 
-  it('renders BaseCero as a hybrid page with its playground', () => {
-    const html = page('es/projects/basecero/index.html');
-    expect(html).toContain('data-media="hybrid"');
-    expect(html).toContain('data-playground-load');
-    expect(html).toContain('basecero.alvarotc.com/app/');
-  });
-
   it('renders Quedamos as a hybrid page with screens and features', () => {
     const html = page('projects/quedamos/index.html');
     expect(html).toContain('data-media="hybrid"');
@@ -229,6 +220,12 @@ describe.skipIf(!built)('built project pages', () => {
 
   it('does not build the hidden projects', () => {
     expect(existsSync(join(dist, 'projects/create-astro-blog/index.html'))).toBe(false);
+  });
+
+  it('does not build the retired BaseCero page', () => {
+    ['projects', 'es/projects'].forEach((dir) =>
+      expect(existsSync(join(dist, dir, 'basecero')), dir).toBe(false),
+    );
   });
 
   it('shows the Bito cover on the home without the old PNGs', () => {

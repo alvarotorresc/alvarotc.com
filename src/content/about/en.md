@@ -83,7 +83,7 @@ stages:
     title: 'My own things'
     icon: construction
     paragraphs:
-      - 'Outside work I build my own things: [Bito](/projects/bito), [Quedamos](/projects/quedamos), [BaseCero](/projects/basecero), [Cheesy](/projects/cheesy) and now [Huellas](/projects/huellas). All free software, with the decisions written down on the blog.'
+      - 'Outside work I build my own things: [Bito](/projects/bito), [Quedamos](/projects/quedamos), [Cheesy](/projects/cheesy) and now [Huellas](/projects/huellas). All free software, with the decisions written down on the blog.'
       - 'I build in public. I document the process on the blog, on video and on social media: what worked, what broke and why. Decisions, not tutorials.'
     photo: ../../assets/about/desk-2026.jpg
     photoAlt: 'My desk in 2026: a curved ultrawide monitor with the mountain wallpaper, a transparent mechanical keyboard with blue lighting, two mice and a Snorlax desk mat.'

@@ -8,6 +8,8 @@ tags: ['foss', 'privacy', 'local-first', 'pwa', 'finanzas', 'producto']
 source: basecero-tu-dinero-no-vive-en-el-servidor-de-nadie
 ---
 
+> **Note (December 2026):** BaseCero has been retired. I no longer maintain it and the repository is no longer public, so the installation steps and the code address given here no longer apply.
+
 Install any finance app and see what it asks for before letting you log your first expense. An email address. A password. Almost always, your bank credentials, to “automatically sync your transactions.” In exchange, you pay nothing.
 
 There’s a part of that deal that doesn’t show up on the sign-up screen. Someone is compiling—on a server that isn’t yours—a list of where you shop, how much you earn, when you change jobs, and what concerns you enough to write it down. It’s probably the most intimate record that exists about a person, and the more it grows and the more hands touch it, the more people other than you get to decide what’s done with it. The rule is old and never fails: if it’s free and requires your banking information, the right question is, “What’s being sold?”
@@ -57,7 +59,7 @@ It’s the same deal as with your house keys. In exchange for there being no cop
 
 ## How to get it and install it
 
-There’s no app store or installer. BaseCero is a website that your browser saves as an app: it has its own icon, runs in full-screen mode, and works offline. Open [basecero.alvarotc.com](https://basecero.alvarotc.com) and, depending on what you’re using:
+There’s no app store or installer. BaseCero is a website that your browser saves as an app: it has its own icon, runs in full-screen mode, and works offline. Open basecero.alvarotc.com and, depending on what you’re using:
 
 - **Android, with Chrome.** Accept the “Install app” prompt if it appears. If it doesn’t appear: menu ⋮ → “Add to Home Screen.”
 - **iPhone and iPad, only with Safari.** Share button → “Add to Home Screen.” It has to be Safari: iOS doesn’t allow you to install web apps from Chrome or Firefox. This is a limitation imposed by Apple, not BaseCero.
@@ -67,6 +69,6 @@ It takes ten seconds and asks for nothing in return: no email, no registration, 
 
 ## Start at zero
 
-The code is available at [github.com/alvarotorresc/basecero](https://github.com/alvarotorresc/basecero), licensed under the MIT license with nothing hidden. If you track your expenses by hand and want to keep control of them, BaseCero is for you: try it out one afternoon with the current month, and you’ll see right away if it’s a good fit.
+The code is available at github.com/alvarotorresc/basecero, licensed under the MIT license with nothing hidden. If you track your expenses by hand and want to keep control of them, BaseCero is for you: try it out one afternoon with the current month, and you’ll see right away if it’s a good fit.
 
 And if something’s missing, or something doesn’t add up, the place to mention it is the repository. That’s where I’ll read it and respond—publicly.

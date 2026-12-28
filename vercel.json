@@ -3,6 +3,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/projects/basecero/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/es/projects/basecero/",
+      "destination": "/es/projects/",
+      "permanent": true
+    },
+    {
       "source": "/blog/topic/proyectos/",
       "destination": "/blog/topic/projects/",
       "permanent": true
