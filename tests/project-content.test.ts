@@ -514,42 +514,6 @@ describe('cheesy copy in both languages', () => {
   });
 });
 
-describe.each(['es', 'en'])('basecero (%s)', (lang) => {
-  const source = read(lang, 'basecero');
-
-  it('is a published hybrid project under MIT', () => {
-    expect(field(source, 'kind')).toBe('hybrid');
-    expect(field(source, 'status')).toBe('published');
-    expect(field(source, 'license')).toBe('MIT');
-    expect(field(source, 'url')).toBe('https://basecero.alvarotc.com');
-  });
-
-  it('embeds the app as a pwa playground', () => {
-    expect(source).toContain(
-      "playground: { kind: pwa, src: 'https://basecero.alvarotc.com/app/' }",
-    );
-  });
-
-  it('has a desktop cover and a phone cover', () => {
-    expect(field(source, 'cover')).toContain(`basecero/cover-${lang}.png`);
-    expect(field(source, 'coverMobile')).toContain(`basecero/cover-mobile-${lang}.png`);
-  });
-
-  it('dates v1.0.0 with a real changelog note', () => {
-    expect(source).toMatch(/version: 'v1\.0\.0',\s*\n?\s*date: 2026-09-02,/);
-    expect(source).not.toContain('[DATO]');
-  });
-
-  it('has six screenshots and eight features', () => {
-    expect(source.match(/^ {2}- src: /gm)).toHaveLength(6);
-    expect(source.match(/^ {2}- title: /gm)).toHaveLength(8);
-  });
-
-  it('points only at images that exist', () => {
-    imageRefs(lang, 'basecero').forEach((ref) => expect(existsSync(ref), ref).toBe(true));
-  });
-});
-
 describe.each(['es', 'en'])('create-astro-blog (%s)', (lang) => {
   const source = read(lang, 'create-astro-blog');
 
@@ -679,8 +643,8 @@ describe('every project file', () => {
   });
 
   it('leaves the hidden projects out of the release guard', () => {
-    expect(allFiles).toHaveLength(16);
-    expect(visibleFiles).toHaveLength(14);
+    expect(allFiles).toHaveLength(14);
+    expect(visibleFiles).toHaveLength(12);
     expect(visibleFiles.some((path) => path.endsWith('create-astro-blog.md'))).toBe(false);
   });
 });

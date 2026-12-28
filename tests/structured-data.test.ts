@@ -12,7 +12,6 @@ const CATEGORIES: Record<string, string> = {
   pokeutils: 'ReferenceApplication',
   cheesy: 'GameApplication',
   bito: 'LifestyleApplication',
-  basecero: 'FinanceApplication',
   quedamos: 'SocialNetworkingApplication',
   huellas: 'LifestyleApplication',
 };
